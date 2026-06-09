@@ -1,0 +1,28 @@
+---
+title: Firmware architecture
+slug: mcu-firmware/architecture
+docTags: 
+createdAt: Tue Jun 09 2026 22:24:32 GMT+0000 (Coordinated Universal Time)
+---
+
+Flipper One uses a dual-processor architecture with a high-performance **CPU (Rockchip RK3576)** and a low-power **MCU (Raspberry Pi RP2350)**. While the CPU runs Linux and manages all high-level peripherals (USB, HDMI, M.2, Wi-Fi, Ethernet, and audio), the MCU is responsible for the following tasks:
+
+- Rendering images on the LCD display and controlling backlight brightness.
+- Processing events from the buttons and touchpad, and controlling haptic feedback.
+- Handling 3.5 mm audio jack connect/disconnect and headset button press events.
+- Managing the battery and power subsystems.
+- Managing system power states and implementing Power Bank mode.
+- Managing the main CPU power-on sequence and boot process.
+- Handling communication over the CC pins of the USB-C ports.
+- Exposing two PIO (Programmable I/O) pins to the GPIO expansion connector.
+- Controlling all device LEDs.
+
+![MCU connection diagram](https://api.archbee.com/api/optimize/gyIrWpPSDySAUe-dIkHq5/UN990vu7wCJjEvOdLlCUo_mcu-connection-diagram.jpg)
+
+***
+
+## Firmware architecture
+
+The MCU firmware is built on the [FreeRTOS](https://www.freertos.org/) kernel and a set of libraries and drivers organized in a layered architecture.
+
+![MCU firmware architecture](https://api.archbee.com/api/optimize/gyIrWpPSDySAUe-dIkHq5/ly6DbbqKrvFJ8sy8bQpBJ_mcu-firmware-architecture.jpg)

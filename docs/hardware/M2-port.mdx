@@ -1,0 +1,536 @@
+---
+title: Tech specs:
+slug: hardware/m2-port
+docTags: 
+createdAt: Tue Jun 09 2026 22:24:34 GMT+0000 (Coordinated Universal Time)
+---
+
+![Flipper One M.2 expansion port](https://api.archbee.com/api/optimize/gyIrWpPSDySAUe-dIkHq5/kBlEnOejqiBC8G0lTmnOK_m2-expansion-port.png)
+
+The M.2 port is an internal expansion slot for cellular modems, Wi-Fi, SDR, NVMe SSDs, GNSS modules, AI accelerators, and similar off-the-shelf M.2 modules. It sits at the back of the device, under the Back Plate.
+
+- **M.2 type:** Key B
+- **Supported sizes:** 2230(via extender), 2242, 3042, 3052
+- **Supported thickness:** up to D3 (double-sided modules)
+- **Interfaces:** PCIe 2.1 ×1 / USB 2.0 / USB 3.1 / SATA3 / Serial Audio / UART / I²C / SIM card + eSIM
+
+***
+
+## M.2 port schematic
+
+<Iframe code="<iframe src=&#x22;https://personal-viewer.365.altium.com/client/index.html?feature=embed&source=B61B98C6-CB3B-41BC-955F-FA98C558A671&activeView=SCH&#x22; width=&#x22;1280&#x22; height=&#x22;720&#x22; style=&#x22;overflow:hidden;border:none;width:100%;height:500px;&#x22; scrolling=&#x22;no&#x22; allowfullscreen=&#x22;true&#x22; onload=&#x22;window.top.scrollTo(0,0);&#x22;></iframe>" iframeHeight="500">
+
+</Iframe>
+
+***
+
+## M.2 port pinout
+
+![Flipper One M.2 port pinout](https://api.archbee.com/api/optimize/gyIrWpPSDySAUe-dIkHq5/-ST2AeT5TYf-H8XH8T-wS_m2-port-pinout.jpg)
+
+<table isTableHeaderOn="true" columnWidths="271,57,61,270">
+  <tr>
+    <td align="center">
+      **Description**
+    </td>
+    <td align="center">
+      **PIN**
+    </td>
+    <td align="center">
+      **PIN**
+    </td>
+    <td align="center">
+      **Description**
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      —
+    </td>
+    <td align="center">
+      **—**
+    </td>
+    <td align="center">
+      **1**
+    </td>
+    <td align="center">
+      CONFIG\_3
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      3.3V
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **2**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **3**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      GND
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      3.3V
+    </td>
+    <td align="center">
+      **4**
+    </td>
+    <td align="center">
+      **5**
+    </td>
+    <td align="center">
+      GND
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      FULL\_CARD\_POWER\_OFF# (O)(0/1.8V or 3.3V)
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **6**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **7**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      USB\_D+
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      W\_DISABLE1# (O)(0/1.8V/3.3V)
+    </td>
+    <td align="center">
+      **8**
+    </td>
+    <td align="center">
+      **9**
+    </td>
+    <td align="center">
+      USB\_D-
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      GPIO\_9/DAS/DSS (I/O)/LED\_1# (I)(0/3.3V)
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **10**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **11**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      GND
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      CONNECTOR KEY B
+    </td>
+    <td align="center">
+      **—**
+    </td>
+    <td align="center">
+      **—**
+    </td>
+    <td align="center">
+      CONNECTOR KEY B
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      GPIO\_5 (I/O)(0/1.8V)
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **20**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **21**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      CONFIG\_0
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      GPIO\_6 (I/O)(0/1.8V)
+    </td>
+    <td align="center">
+      **22**
+    </td>
+    <td align="center">
+      **23**
+    </td>
+    <td align="center">
+      GPIO\_11 (I/O)(0/1.8V)
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      GPIO\_7 (I/O)(0/1.8V)
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **24**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **25**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      DPR (O)(0/1.8V)
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      GPIO\_10 (I/O)(0/1.8V)
+    </td>
+    <td align="center">
+      **26**
+    </td>
+    <td align="center">
+      **27**
+    </td>
+    <td align="center">
+      GND
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      PLA\_S2# (I)/GPIO\_8 (I/O)(0/1.8V)
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **28**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **29**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      PERn1/USB3.1-Rx-/SSIC-RxN
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      UIM\_RESET (I)
+    </td>
+    <td align="center">
+      **30**
+    </td>
+    <td align="center">
+      **31**
+    </td>
+    <td align="center">
+      PERp1/USB3.1-Rx+/SSIC-RxP
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      UIM\_CLK (I)
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **32**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **33**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      GND
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      UIM\_DATA (I/O)
+    </td>
+    <td align="center">
+      **34**
+    </td>
+    <td align="center">
+      **35**
+    </td>
+    <td align="center">
+      PETn1/USB3.1-Tx-/SSIC-TxN
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      UIM\_PWR (I)
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **36**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **37**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      PETp1/USB3.1-Tx+/SSIC-TxP
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      DEVSLP (O)
+    </td>
+    <td align="center">
+      **38**
+    </td>
+    <td align="center">
+      **39**
+    </td>
+    <td align="center">
+      GND
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      GPIO\_0 (I/O)/SMB\_CLK (I/O)/(0/1.8V)
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **40**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **41**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      PERn0/SATA-B+
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      GPIO\_1 (I/O)/SMB\_DATA (I/O)/(0/1.8V)
+    </td>
+    <td align="center">
+      **42**
+    </td>
+    <td align="center">
+      **43**
+    </td>
+    <td align="center">
+      PERp0/SATA-B-
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      GPIO\_2 (I/O)/ALERT# (I)(0/1.8V)
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **44**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **45**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      GND
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      GPIO\_3 (I/O)(0/1.8V)
+    </td>
+    <td align="center">
+      **46**
+    </td>
+    <td align="center">
+      **47**
+    </td>
+    <td align="center">
+      PETn0/SATA-A-
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      GPIO\_4 (I/O)(0/1.8V)
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **48**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **49**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      PETp0/SATA-A+
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      PERST# (O)(0/1.8V/3.3V)
+    </td>
+    <td align="center">
+      **50**
+    </td>
+    <td align="center">
+      **51**
+    </td>
+    <td align="center">
+      GND
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      CLKREQ# (I/O)(0/1.8V/3.3V)
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **52**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **53**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      REFCLKn
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      PEWAKE# (I/O)(0/1.8V/3.3V)
+    </td>
+    <td align="center">
+      **54**
+    </td>
+    <td align="center">
+      **55**
+    </td>
+    <td align="center">
+      REFCLKp
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      NC
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **56**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **57**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      GND
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      NC
+    </td>
+    <td align="center">
+      **58**
+    </td>
+    <td align="center">
+      **59**
+    </td>
+    <td align="center">
+      ANTCTL0 (I)(0/1.8V)
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      COEX3 (I/O)(0/1.8V)
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **60**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **61**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      ANTCTL1 (I)(0/1.8V)
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      COEX\_TXD (O)(0/1.8V)
+    </td>
+    <td align="center">
+      **62**
+    </td>
+    <td align="center">
+      **63**
+    </td>
+    <td align="center">
+      ANTCTL2 (I)(0/1.8V)
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      COEX\_RXD (I)(0/1.8V)
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **64**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **65**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      ANTCTL3 (I)(0/1.8V)
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      SIM DETECT (O)
+    </td>
+    <td align="center">
+      **66**
+    </td>
+    <td align="center">
+      **67**
+    </td>
+    <td align="center">
+      RESET# (O)(0/1.8V)
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      SUSCLK (O)(0/1.8V/3.3V)
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **68**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **69**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      CONFIG\_1
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      3.3 V/VBAT
+    </td>
+    <td align="center">
+      **70**
+    </td>
+    <td align="center">
+      **71**
+    </td>
+    <td align="center">
+      GND
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      3.3 V/VBAT
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **72**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **73**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      VIO\_CFG (I) or GND
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      3.3 V/VBAT
+    </td>
+    <td align="center">
+      **74**
+    </td>
+    <td align="center">
+      **75**
+    </td>
+    <td align="center">
+      CONFIG\_2
+    </td>
+  </tr>
+</table>

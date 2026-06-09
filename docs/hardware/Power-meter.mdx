@@ -1,0 +1,53 @@
+---
+title: Power meter
+slug: hardware/power-meter
+docTags: 
+createdAt: Tue Jun 09 2026 22:24:33 GMT+0000 (Coordinated Universal Time)
+---
+
+On the front right side of Flipper One, there is a power meter that enables real-time monitoring of the device’s power subsystem. It helps understand what is happening under the hood: whether the system is idle or active, charging or discharging, and how much power the connected USB power source is supplying.
+
+The power meter consists of four separate sections:
+
+- **Battery discharge gauge.** The gauge displays power drawn from the battery in real time.
+- **Power & charging status lights.** The battery icon is green when the device is powered on and red when the power source output is insufficient to charge the battery. The green lightning-in-battery icon shows it is charging.
+- **Input power gauge.** The gauge displays the USB-C1 port input power. You can see if power is not enough to charge the battery.
+- **USB-C power in status light.** Lights up when a power source connects to USB-C1 port of the device.
+
+![Power meter sections](https://api.archbee.com/api/optimize/gyIrWpPSDySAUe-dIkHq5/RaJYxaQv0oB3FsLFEr_4I_flipper-one-power-meter.jpg "Power meter sections")
+
+## Power meter state examples
+
+The following describes common use cases and how the power meter shows the device’s power state in each of them, depending on the power received via the USB-C1 port, the device’s power consumption, and the battery charging state.
+
+***
+
+### Case 1: Battery-powered operation
+
+The device is powered only by the battery and is discharging. The green battery indicator is on, and the battery discharge gauge blinks to show current draw from the battery.
+
+<Image src="https://api.archbee.com/api/optimize/gyIrWpPSDySAUe-dIkHq5/Vk33JNq96iWrFzLs28OuZ_flipper-one-power-meter-battery-only.jpg" size="90" position="center" caption="The device is powered only by the battery and is discharging" sha="cca14fd7e0e15fc2f9c3bb3bfff2324347acf852" initialPath="/files/pics/flipper-one-power-meter-battery-only.jpg" githubPath="docs/files/pics/flipper-one-power-meter-battery-only.jpg"></Image>
+
+***
+
+### Case 2: USB-powered operation, battery charging
+
+A power source is connected to USB-C1, and its output is sufficient to both power the device and charge the battery. The input power gauge shows the power drawn by the device from the USB-C1 port, including charging.
+
+<Image src="https://api.archbee.com/api/optimize/gyIrWpPSDySAUe-dIkHq5/_9kyr2OWueqn9ug83LbOW_flipper-one-power-meter-battery-charging.jpg" size="90" position="center" caption="USB-C1 powers the device while charging the battery" sha="be517bda36c3ed7cbacc051d5bd5b9bac459ab65" initialPath="/files/pics/flipper-one-power-meter-battery-charging.jpg" githubPath="docs/files/pics/flipper-one-power-meter-battery-charging.jpg"></Image>
+
+***
+
+### Case 3: USB-powered operation, battery fully charged
+
+A power source is connected to USB-C1, but the battery is not charging because it is fully charged. The lightning icon inside the battery is off, indicating no charging. The input power gauge shows the power drawn by the device from the USB-C1 port.
+
+<Image src="https://api.archbee.com/api/optimize/gyIrWpPSDySAUe-dIkHq5/AbCWZsnOTMxxIiKTMpWRC_flipper-one-power-meter-usb-only.jpg" size="90" position="center" caption="A power source is connected to USB-C1, but the battery is already fully charged" sha="f16eefa39393df15218f0c54d2b4f3e6d800645c" initialPath="/files/pics/flipper-one-power-meter-usb-only.jpg" githubPath="docs/files/pics/flipper-one-power-meter-usb-only.jpg"></Image>
+
+***
+
+### Case 4: Not enough power from USB
+
+A power source is connected to USB-C1, but its output is insufficient to charge the battery while the device is operating, so the lightning-in-battery icon is off and the battery icon is red. The battery discharge gauge shows the power drawn from the battery, while the input power gauge shows the power supplied through the USB-C1 port.
+
+<Image src="https://api.archbee.com/api/optimize/gyIrWpPSDySAUe-dIkHq5/JeAfJESb_w-TKojJBc9ZD_flipper-one-power-meter-battery-not-charging.jpg" size="90" position="center" caption="USB-C1 power is insufficient to charge the battery during operation" sha="7c1385241f374274a6022a136209af8f8a1b5cb1" initialPath="/files/pics/flipper-one-power-meter-battery-not-charging.jpg" githubPath="docs/files/pics/flipper-one-power-meter-battery-not-charging.jpg"></Image>
