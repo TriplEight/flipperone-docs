@@ -1,0 +1,187 @@
+---
+title: Controls
+slug: general/tech-specs/controls
+docTags: 
+createdAt: Tue Jun 09 2026 22:24:33 GMT+0000 (Coordinated Universal Time)
+---
+
+This page describes the controls of Flipper One — the buttons, touchpad, and D-pad used to navigate the interface, switch apps, and trigger device-level actions like power and recovery. Most buttons are adaptive and context-dependent: their current action is shown on the screen above the button.
+
+![Flipper One controls](https://api.archbee.com/api/optimize/gyIrWpPSDySAUe-dIkHq5/6VIG-0kf09Pch9kco5he6_controls-explainer.png)
+
+***
+
+## Controls description
+
+<table isTableHeaderOn="true" columnWidths="231,429">
+  <tr>
+    <td align="center">
+      **Control**
+    </td>
+    <td align="left">
+      **Description**
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      **PTT Button**
+      ![](https://api.archbee.com/api/optimize/3StCFqarJkJQZV-7N79yY/xsFRd7Ahws8dSdVisqNsB-20260122-124532.svg)
+    </td>
+    <td align="left">
+      Push-to-talk button to activate microphone in walkie-talkie mode, for voice control and more.
+      This button may be used as an adaptive App-Defined Button. In this case, the current action is context-dependent and displayed on the screen.
+      ‎
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      **Touchpad**
+      ![](https://api.archbee.com/api/optimize/3StCFqarJkJQZV-7N79yY/JP__awtzIDsLFT4Nb-nco-20260122-124532.svg)
+    </td>
+    <td align="left">
+      Touchpad for on-screen keyboard and menu navigation, content scrolling. Support horizontal and vertical scroll.
+      Most likely will be always duplicate D-pad navigation and will be used for quick move in long lists.
+      ‎
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      **ESC button**
+      ![](https://api.archbee.com/api/optimize/3StCFqarJkJQZV-7N79yY/6Xjs07cOI-ba4BxRR7EO0-20260122-124532.svg)
+    </td>
+    <td align="left">
+      Adaptive App-Defined Button. Current action is context dependent and displayed on screen above the button.
+      **Recommended UI actions:** cancel, stop, pause, breake, abort, back, discard.
+      ‎
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colSpan="1" rowSpan="1">
+      **Edit button**
+      ![](https://api.archbee.com/api/optimize/3StCFqarJkJQZV-7N79yY/rDgkRg_dF9IFOgihFVzjh-20260122-124532.svg)
+    </td>
+    <td align="left" colSpan="1" rowSpan="1">
+      Adaptive App-Defined Button. Current action is context dependent and displayed on screen above the button.
+      **Recommended UI actions:** more, edit, extra, config, rename.
+      ‎
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colSpan="1" rowSpan="1">
+      **Power button**
+      ![](https://api.archbee.com/api/optimize/3StCFqarJkJQZV-7N79yY/Wajayyyz7n7hH5qMcgFR3-20260122-124532.svg)
+    </td>
+    <td align="left" colSpan="1" rowSpan="1">
+      `Long press for 1 second:` Device power mode control: turn ON/OFF, reboot.
+      `Short press on Linux level:` Action is context dependent and displayed on screen above the button.
+      ‎
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colSpan="1" rowSpan="1">
+      **View button**
+      ![](https://api.archbee.com/api/optimize/3StCFqarJkJQZV-7N79yY/Z8AnX2Jf40l1Zop7HwdWE-20260122-124532.svg)
+    </td>
+    <td align="left" colSpan="1" rowSpan="1">
+      Adaptive App-Defined Button. Current action is context dependent and displayed on screen above the button.
+      **Recommended UI actions:** help, search, view.
+      ‎
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colSpan="1" rowSpan="1">
+      **Run button**
+      ![](https://api.archbee.com/api/optimize/3StCFqarJkJQZV-7N79yY/7V284sTkyMo-Kh8iEm5FU-20260122-124532.svg)
+    </td>
+    <td align="left" colSpan="1" rowSpan="1">
+      Adaptive App-Defined Button. Current action is context dependent and displayed on screen above the button.
+      **Recommended UI actions:** start, run, enter, save.
+      ‎
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colSpan="1" rowSpan="1">
+      **App Switcher**
+      ![](https://api.archbee.com/api/optimize/3StCFqarJkJQZV-7N79yY/QSbhOJEmg3J-QEZEoJ9Hf-20260122-124532.svg)
+    </td>
+    <td align="left" colSpan="1" rowSpan="1">
+      **Works only on Linux level:**
+      ALT+TAB like button, list all opened apps windows.
+      ‎
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colSpan="1" rowSpan="1">
+      **Back button**
+      ![](https://api.archbee.com/api/optimize/3StCFqarJkJQZV-7N79yY/isUzdRsHTCEmLK39viMeA-20260122-124532.svg)
+    </td>
+    <td align="left" colSpan="1" rowSpan="1">
+      Back, exit in menus and apps.
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colSpan="1" rowSpan="1">
+      **D-pad**
+      ![](https://api.archbee.com/api/optimize/3StCFqarJkJQZV-7N79yY/8ws4ll4i12rS5doBU3TeK-20260122-124532.svg)
+    </td>
+    <td align="left" colSpan="1" rowSpan="1">
+      Main navigation D-pad with 5-buttons: UP, DOWN, LEFT, RIGHT and OK in center.
+    </td>
+  </tr>
+</table>
+
+***
+
+## Buttons shortcuts&#x20;
+
+Some buttons and their combinations have hardware-defined behavior that does not depend on software. These combinations can hardware-reset, power off, or put the device into full recovery mode.
+
+<table isTableHeaderOn="true" columnWidths="231,429">
+  <tr>
+    <td align="center">
+      **Action**
+    </td>
+    <td align="left">
+      **Description**
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      **Hardware Restart**
+    </td>
+    <td align="left">
+      `Back + Left` — hold for 0.5 seconds, ⚠️ but we want 3 seconds? An analog circuit (OR gate) charges a capacitor and sends a reset to all chips: MCU, CPU, and two expanders.
+      ‎
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      **Power ON**
+    </td>
+    <td align="left">
+      Hold `Power` button for 1 sec to turn ON device from Power OFF.
+      First turn ON from transport mode is the same Power ON. Connecting USB to charging port also Power ON the device.
+      ‎
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      **Full Power Cycle (Hardware Reboot)**
+    </td>
+    <td align="left">
+      Hold `Power` button for 10 seconds to completely power cycle device. It will quickly turn off and on battery.
+      What will happen when USB charger connected?
+      ‎
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colSpan="1" rowSpan="1">
+      **Firmware Recovery**
+    </td>
+    <td align="left" colSpan="1" rowSpan="1">
+      Hold `??? + ???` before Powering ON or power cycle to enter in MCU Firmware Recovery.
+      TODO: Find better shortcut
+      ‎
+    </td>
+  </tr>
+</table>

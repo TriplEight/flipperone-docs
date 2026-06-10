@@ -9,36 +9,40 @@
     "assets": "files",
     "docsTree": [
       {
+        "path": "NM_DBOfhA8I_93JpPfuVF.mdx",
+        "children": []
+      },
+      {
         "categoryName": "Welcome",
         "isCategory": false,
-        "path": "Welcome.md",
+        "path": "Welcome.mdx",
         "children": []
       },
       {
         "categoryName": "How to join",
         "isCategory": false,
-        "path": "How-to-join.md",
+        "path": "How-to-join.mdx",
         "children": []
       },
       {
         "categoryName": "🚧 Open tasks",
         "isCategory": false,
-        "path": "Open-tasks.md",
+        "path": "Open-tasks.mdx",
         "children": []
       },
       {
         "categoryName": "Dev Log",
         "isCategory": false,
-        "path": "dev-log/Dev-Log.md",
-        "isFoldedByDefault": true,
+        "path": "dev-log/Dev-Log.mdx",
         "children": [
           {
             "categoryName": "#1",
             "isCategory": false,
-            "path": "dev-log/1.md",
+            "path": "dev-log/1.mdx",
             "children": []
           }
-        ]
+        ],
+        "isFoldedByDefault": true
       },
       {
         "categoryName": "General",
@@ -47,12 +51,12 @@
           {
             "categoryName": "Tech Specs",
             "isCategory": false,
-            "path": "general/Tech-Specs.md",
+            "path": "general/Tech-Specs.mdx",
             "children": [
               {
                 "categoryName": "Controls",
                 "isCategory": false,
-                "path": "general/Controls.md",
+                "path": "general/Controls.mdx",
                 "children": []
               }
             ]
@@ -60,7 +64,7 @@
           {
             "categoryName": "Features",
             "isCategory": false,
-            "path": "general/Features.md",
+            "path": "general/Features.mdx",
             "children": []
           }
         ]
@@ -72,48 +76,48 @@
           {
             "categoryName": "About Hardware",
             "isCategory": false,
-            "path": "hardware/About-Hardware.md",
+            "path": "hardware/About-Hardware.mdx",
             "children": []
           },
           {
             "categoryName": "Power subsystem",
             "isCategory": false,
-            "path": "hardware/Power-subsystem.md",
+            "path": "hardware/Power-subsystem.mdx",
             "children": []
           },
           {
             "categoryName": "Power meter",
             "isCategory": false,
-            "path": "hardware/Power-meter.md",
+            "path": "hardware/Power-meter.mdx",
             "children": []
           },
           {
             "categoryName": "Wi-Fi & Bluetooth",
             "isCategory": false,
-            "path": "hardware/WiFi-Bluetooth.md",
+            "path": "hardware/WiFi-Bluetooth.mdx",
             "children": []
           },
           {
             "categoryName": "M.2 port",
             "isCategory": false,
-            "path": "hardware/M2-port.md",
+            "path": "hardware/M2-port.mdx",
             "children": [
               {
                 "categoryName": "M.2 modules",
                 "isCategory": false,
-                "path": "hardware/M2-Modules.md",
+                "path": "hardware/M2-Modules.mdx",
                 "children": [
                   {
                     "categoryName": "Satellite modem",
                     "isCategory": false,
-                    "path": "hardware/M2-satellite-modem.md",
-                    "children": [ ]
+                    "path": "hardware/M2-satellite-modem.mdx",
+                    "children": []
                   },
                   {
                     "categoryName": "GNSS receiver",
                     "isCategory": false,
-                    "path": "hardware/M2-gnss-receiver.md",
-                    "children": [ ]
+                    "path": "hardware/M2-gnss-receiver.mdx",
+                    "children": []
                   }
                 ]
               }
@@ -122,12 +126,12 @@
           {
             "categoryName": "GPIO port",
             "isCategory": false,
-            "path": "hardware/GPIO-port.md",
+            "path": "hardware/GPIO-port.mdx",
             "children": [
               {
                 "categoryName": "GPIO modules",
                 "isCategory": false,
-                "path": "hardware/GPIO-Modules.md",
+                "path": "hardware/GPIO-Modules.mdx",
                 "children": []
               }
             ]
@@ -135,7 +139,7 @@
           {
             "categoryName": "Debug Probe",
             "isCategory": false,
-            "path": "hardware/Debug-probe.md",
+            "path": "hardware/Debug-probe.mdx",
             "children": []
           }
         ]
@@ -147,19 +151,19 @@
           {
             "categoryName": "About Mechanics",
             "isCategory": false,
-            "path": "mechanics/About-Mechanics.md",
+            "path": "mechanics/About-Mechanics.mdx",
             "children": []
           },
           {
             "categoryName": "Heatsink",
             "isCategory": false,
-            "path": "mechanics/Heatsink.md",
+            "path": "mechanics/Heatsink.mdx",
             "children": []
           },
           {
             "categoryName": "Module mounting system",
             "isCategory": false,
-            "path": "mechanics/Module-mounting-system.md",
+            "path": "mechanics/Module-mounting-system.mdx",
             "children": []
           }
         ]
@@ -171,49 +175,49 @@
           {
             "categoryName": "About Linux (CPU Software)",
             "isCategory": false,
-            "path": "cpu-software/About-CPU-Software.md",
+            "path": "cpu-software/About-CPU-Software.mdx",
             "children": []
           },
           {
             "categoryName": "Flipper OS",
             "isCategory": false,
-            "path": "cpu-software/Flipper-OS.md",
+            "path": "cpu-software/Flipper-OS.mdx",
             "children": []
           },
           {
             "categoryName": "FlipCTL",
             "isCategory": false,
-            "path": "cpu-software/FlipCTL.md",
+            "path": "cpu-software/FlipCTL.mdx",
             "children": []
           },
           {
             "categoryName": "Build system",
             "isCategory": false,
-            "path": "cpu-software/Build-system.md",
+            "path": "cpu-software/Build-system.mdx",
             "children": []
           },
           {
             "categoryName": "How to build a Linux image",
             "isCategory": false,
-            "path": "cpu-software/How-to-build-linux-image.md",
+            "path": "cpu-software/How-to-build-linux-image.mdx",
             "children": []
           },
           {
             "categoryName": "How to install a Linux image",
             "isCategory": false,
-            "path": "cpu-software/How-to-install-linux-image.md",
+            "path": "cpu-software/How-to-install-linux-image.mdx",
             "children": []
           },
           {
             "categoryName": "RK3576 Mainline Support",
             "isCategory": false,
-            "path": "cpu-software/rk3576-mainlining.md",
+            "path": "cpu-software/rk3576-mainlining.mdx",
             "children": []
           },
           {
             "categoryName": "Supported boards",
             "isCategory": false,
-            "path": "cpu-software/Supported-boards.md",
+            "path": "cpu-software/Supported-boards.mdx",
             "children": []
           }
         ]
@@ -225,31 +229,31 @@
           {
             "categoryName": "About MCU Firmware",
             "isCategory": false,
-            "path": "mcu-firmware/About-MCU-Firmware.md",
+            "path": "mcu-firmware/About-MCU-Firmware.mdx",
             "children": []
           },
           {
             "categoryName": "Firmware architecture",
             "isCategory": false,
-            "path": "mcu-firmware/Architecture.md",
+            "path": "mcu-firmware/Architecture.mdx",
             "children": []
           },
           {
             "categoryName": "MCU↔CPU interface",
             "isCategory": false,
-            "path": "mcu-firmware/MCU-CPU-interconnect.md",
+            "path": "mcu-firmware/MCU-CPU-interconnect.mdx",
             "children": []
           },
           {
             "categoryName": "How to build firmware",
             "isCategory": false,
-            "path": "mcu-firmware/How-to-build-firmware.md",
+            "path": "mcu-firmware/How-to-build-firmware.mdx",
             "children": []
           },
           {
             "categoryName": "Firmware update",
             "isCategory": false,
-            "path": "mcu-firmware/Firmware-update.md",
+            "path": "mcu-firmware/Firmware-update.mdx",
             "children": []
           }
         ]
@@ -261,19 +265,19 @@
           {
             "categoryName": "About User Interface",
             "isCategory": false,
-            "path": "user-interface/About-User-Interface.md",
+            "path": "user-interface/About-User-Interface.mdx",
             "children": []
           },
           {
             "categoryName": "Design guide",
             "isCategory": false,
-            "path": "user-interface/Design-guide.md",
+            "path": "user-interface/Design-guide.mdx",
             "children": []
           },
-                    {
+          {
             "categoryName": "Operation modes",
             "isCategory": false,
-            "path": "user-interface/Operation-modes.md",
+            "path": "user-interface/Operation-modes.mdx",
             "children": []
           }
         ]
@@ -285,30 +289,30 @@
           {
             "categoryName": "About Testing",
             "isCategory": false,
-            "path": "testing/About-Testing.md",
+            "path": "testing/About-Testing.mdx",
             "children": []
           },
           {
             "categoryName": "General",
             "isCategory": false,
-            "path": "testing/General.md",
+            "path": "testing/General.mdx",
             "children": []
           },
           {
             "categoryName": "Power",
             "isCategory": false,
-            "path": "testing/Power.md",
+            "path": "testing/Power.mdx",
             "children": []
           },
           {
             "categoryName": "Graphics",
             "isCategory": false,
-            "path": "testing/Graphics.md",
+            "path": "testing/Graphics.mdx",
             "children": [
               {
                 "categoryName": "Video decoding",
                 "isCategory": false,
-                "path": "testing/Video-decoding.md",
+                "path": "testing/Video-decoding.mdx",
                 "children": []
               }
             ]
@@ -316,29 +320,29 @@
           {
             "categoryName": "Network",
             "isCategory": false,
-            "path": "testing/Network.md",
+            "path": "testing/Network.mdx",
             "children": []
           },
           {
             "categoryName": "M.2 Modules",
             "isCategory": false,
-            "path": "testing/M_2.md",
+            "path": "testing/M_2.mdx",
             "children": [
               {
                 "categoryName": "Cellular modems",
                 "isCategory": false,
-                "path": "testing/Cellular-Modems.md",
+                "path": "testing/Cellular-Modems.mdx",
                 "children": [
                   {
                     "categoryName": "RM530N-GL",
                     "isCategory": false,
-                    "path": "testing/RM530N-GL.md",
+                    "path": "testing/RM530N-GL.mdx",
                     "children": []
                   },
                   {
                     "categoryName": "FM350-GL",
                     "isCategory": false,
-                    "path": "testing/FM350-GL.md",
+                    "path": "testing/FM350-GL.mdx",
                     "children": []
                   }
                 ]
@@ -354,44 +358,54 @@
           {
             "categoryName": "About Docs",
             "isCategory": false,
-            "path": "resources/docs/About-Docs.md",
+            "path": "resources/docs/About-Docs.mdx",
             "children": [
               {
                 "categoryName": "Markup reference",
                 "isCategory": false,
-                "path": "resources/docs/Markup-reference.md"
+                "path": "resources/docs/Markup-reference.mdx",
+                "children": []
               },
               {
                 "categoryName": "Style guide",
                 "isCategory": false,
-                "path": "resources/docs/Style-guide.md"
+                "path": "resources/docs/Style-guide.mdx",
+                "children": []
               },
               {
                 "categoryName": "Preview and test the docs",
                 "isCategory": false,
-                "path": "resources/docs/How-to-preview-archbee.md"
+                "path": "resources/docs/How-to-preview-archbee.mdx",
+                "children": []
               },
               {
                 "categoryName": "Glossary",
                 "isCategory": false,
-                "path": "resources/docs/Glossary.md"
+                "path": "resources/docs/Glossary.mdx",
+                "children": []
               }
             ]
           },
           {
             "categoryName": "Rockchip RK3576",
             "isCategory": false,
-            "path": "resources/rockchip/Rockchip-RK3576.md",
+            "path": "resources/rockchip/Rockchip-RK3576.mdx",
             "children": [
               {
                 "categoryName": "RK3576 boot flow",
                 "isCategory": false,
-                "path": "resources/rockchip/RK3576-Boot-flow.md",
+                "path": "resources/rockchip/RK3576-Boot-flow.mdx",
                 "children": []
               }
             ]
           }
         ]
+      },
+      {
+        "categoryName": "Shadow Docs",
+        "isCategory": true,
+        "children": [],
+        "isShadowDocs": true
       }
     ]
   }

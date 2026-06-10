@@ -1,0 +1,1023 @@
+---
+title: MicroSD card slot
+slug: general/tech-specs
+docTags: 
+createdAt: Tue Jun 09 2026 22:24:33 GMT+0000 (Coordinated Universal Time)
+---
+
+This page describes the full technical specifications of the Flipper One. Since the device is under active development, specifications may change.
+
+![Flipper One outline](https://api.archbee.com/api/optimize/gyIrWpPSDySAUe-dIkHq5/r_0qFsLfRQkhxvdxKkHbT_tech-specs-main.png)
+
+***
+
+## Size and weight
+
+⚠️ Final weight is pending — value below is a placeholder.
+
+![Flipper One — front view with dimensions](https://api.archbee.com/api/optimize/gyIrWpPSDySAUe-dIkHq5/Ord7ap9BxULJp4Mwm7ZV6_flipper-one-dimensions.png)
+
+- **Width:** 155 mm (6.1 inches)
+- **Height:** 67 mm (2.64 inches)
+- **Depth:** 40 mm (1.57 inches)
+- **Weight:** TBD grams (TBD ounces)
+
+***
+
+## Materials
+
+![Flipper One materials](https://api.archbee.com/api/optimize/gyIrWpPSDySAUe-dIkHq5/0a3tf-km0NfQ3Z7M4Houk_materials-flipper-one.jpg)
+
+- **Body:** PC/ABS
+- **Buttons:** PC/ABS
+- **Screen:** Gorilla Glass
+- **Heat sink:** Anodized aluminum
+- **Bracket:** Anodized aluminum
+- **Lanyard loop:** Anodized aluminum
+- **Bumpers:** TPU
+
+***
+
+## Monochrome LCD display
+
+- **Resolution:** 256 × 144 pixels
+- **Grayscale:** 64 levels (6-bit)
+- **Interface:** QSPI (driven by MCU)
+
+***
+
+## Ports
+
+![Flipper One top and back ports](https://api.archbee.com/api/optimize/gyIrWpPSDySAUe-dIkHq5/II6BaJcpp51hmbIA5yKNw_top-and-back-ports.png)
+
+![Flipper One audio port and USB-C1](https://api.archbee.com/api/optimize/gyIrWpPSDySAUe-dIkHq5/nhQXuW0f0KJMBU-Nn_KTx_audio-port-and-usb-c1.png)
+
+![Flipper One Ethernet ports](https://api.archbee.com/api/optimize/gyIrWpPSDySAUe-dIkHq5/SDfdR1sGkUIpKj_e0PMDE_ethernet-ports.png)
+
+![Flipper One MicroSD and SIM slots](https://api.archbee.com/api/optimize/gyIrWpPSDySAUe-dIkHq5/_U5IISSe8ewovHtIcyc5F_microsd-and-sim-slots.png)
+
+- **USB-C1:** USB 3.1 (5 Gbps), DisplayPort Alt Mode, USB Power Delivery charging
+- **USB-C2:** USB 3.1 (5 Gbps), host only, power out
+- **USB-A:** USB 3.1 (5 Gbps), host only, power out
+- **HDMI out:** full-size, v2.1, CEC support, 4K @ 120 Hz
+- **Ethernet:** 2× RJ45, Gigabit
+- **3.5 mm audio jack:** stereo out and microphone input (TRRS)
+- **SIM card slot:** Nano SIM (4FF), passively connected to M.2 port
+
+***
+
+## Controls
+
+![Flipper One controls](https://api.archbee.com/api/optimize/gyIrWpPSDySAUe-dIkHq5/6VIG-0kf09Pch9kco5he6_controls-explainer.png "Flipper One controls")
+
+- **Touchpad:** fast scrolling, haptic feedback
+- **App buttons:** 5 buttons below the screen
+- **Power button:** Power ON / Sleep / OFF, CTRL+ALT+DEL menu, kill app
+- **5-button D-pad:** directional navigation
+- **Back button:** return
+- **App Switcher:** single click = ALT+TAB, double click = extra menu
+- **Push-to-Talk (PTT) button:** controllable in Linux userspace
+
+***
+
+## Main CPU — RK3576
+
+![Flipper One CPU and MCU](https://api.archbee.com/api/optimize/gyIrWpPSDySAUe-dIkHq5/F05HnowEw9a33Zczooc1q_cpu-and-mcu-flipper-one.png)
+
+- **CPU:** Rockchip RK3576
+- **Cores:** 8 — 4× high-performance ARM Cortex-A72 + 4× efficiency ARM Cortex-A53, up to 2.2 GHz
+- **GPU:** ARM Mali G52 MC3 — OpenGL ES 1.1/2.0/3.2, OpenCL 2.1, Vulkan 1.2
+- **NPU:** 6 TOPS @INT8 — supports int4, int8, int16, FP16, BF16, TF32
+
+***
+
+## Low-power MCU — RP2350
+
+- **MCU:** Raspberry Pi RP2350B
+- **Cores:** Dual ARM Cortex-M33 @ 150 MHz + Dual RISC-V Hazard3 @ 150 MHz
+- **SRAM:** 520 KB
+- **Flash:** 16 MB
+
+***
+
+## Memory and storage
+
+- **RAM:** 8 GB LPDDR5
+- **Internal storage:** 64 GB UFS 2.2
+- **MicroSD card slot:** ⚠️ (UHS-I SDR104 — needs verification)
+
+***
+
+## Battery and power
+
+- **Battery energy:** 24000 mWh
+- **Battery capacity:** 7000 mAh ⚠️ (not final)
+- **Charger IC:** TI BQ25792, up to 3.32 A
+- **Fuel Gauge:** TI BQ28Z610
+- **Charging:** USB-C Power Delivery, up to 26 V
+
+***
+
+## Wi-Fi & Bluetooth
+
+- **Module:** WXT2AM2101
+- **Wi-Fi chipset:** MediaTek MT7921AUN
+- **Wi-Fi modes:** Wi-Fi 6 (802.11ax), 2.4 / 5 / 6 GHz bands, 2×2 MIMO
+- **Bluetooth:** 5.2 (integrated in MT7921AUN)
+- **Module interface:** USB 3.0
+
+***
+
+## Gigabit Ethernet
+
+- **Ports:** 2× Ethernet (1 Gbit/s)
+- **PHY IC:** Realtek RTL8211F-CG
+
+***
+
+## Video output
+
+- **HDMI:** v2.1, Full-size connector (Type-A), CEC support, up to 4K\@120 Hz
+- **DisplayPort:** v1.4 Alt Mode via USB-C1, up to 4K\@120 Hz
+
+***
+
+## Audio
+
+- **Codec:** Nuvoton NAU8822
+- **Speaker:** ⚠️ needs clarification
+- **3.5 mm jack:** stereo out + microphone input (TRRS)
+
+***
+
+## M.2 expansion port
+
+The M.2 expansion port is at the back of the device, under the Back Plate.
+
+![Flipper One M.2 expansion port](https://api.archbee.com/api/optimize/gyIrWpPSDySAUe-dIkHq5/kBlEnOejqiBC8G0lTmnOK_m2-expansion-port.png)
+
+- **M.2 type:** Key B
+- **Supported sizes:** 2230 (via extender), 2242, 3042, 3052
+- **Supported thickness:** up to S3 (single-sided modules)
+- **Interfaces:** PCIe 2.1 x1 / USB 2.0 / USB 3.1 / SATA3 / Serial Audio / UART / I2C / SIM card
+
+### M.2 port pinout
+
+![Flipper One M.2 port pinout](https://api.archbee.com/api/optimize/gyIrWpPSDySAUe-dIkHq5/-ST2AeT5TYf-H8XH8T-wS_m2-port-pinout.jpg)
+
+<table isTableHeaderOn="true" columnWidths="271,57,61,270">
+  <tr>
+    <td align="center">
+      **Description**
+    </td>
+    <td align="center">
+      **PIN**
+    </td>
+    <td align="center">
+      **PIN**
+    </td>
+    <td align="center">
+      **Description**
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      —
+    </td>
+    <td align="center">
+      **—**
+    </td>
+    <td align="center">
+      **1**
+    </td>
+    <td align="center">
+      CONFIG\_3
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      3.3V
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **2**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **3**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      GND
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      3.3V
+    </td>
+    <td align="center">
+      **4**
+    </td>
+    <td align="center">
+      **5**
+    </td>
+    <td align="center">
+      GND
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      FULL\_CARD\_POWER\_OFF# (O)(0/1.8V or 3.3V)
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **6**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **7**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      USB\_D+
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      W\_DISABLE1# (O)(0/1.8V/3.3V)
+    </td>
+    <td align="center">
+      **8**
+    </td>
+    <td align="center">
+      **9**
+    </td>
+    <td align="center">
+      USB\_D-
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      GPIO\_9/DAS/DSS (I/O)/LED\_1# (I)(0/3.3V)
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **10**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **11**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      GND
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      CONNECTOR KEY B
+    </td>
+    <td align="center">
+      **—**
+    </td>
+    <td align="center">
+      **—**
+    </td>
+    <td align="center">
+      CONNECTOR KEY B
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      GPIO\_5 (I/O)(0/1.8V)
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **20**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **21**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      CONFIG\_0
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      GPIO\_6 (I/O)(0/1.8V)
+    </td>
+    <td align="center">
+      **22**
+    </td>
+    <td align="center">
+      **23**
+    </td>
+    <td align="center">
+      GPIO\_11 (I/O)(0/1.8V)
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      GPIO\_7 (I/O)(0/1.8V)
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **24**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **25**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      DPR (O)(0/1.8V)
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      GPIO\_10 (I/O)(0/1.8V)
+    </td>
+    <td align="center">
+      **26**
+    </td>
+    <td align="center">
+      **27**
+    </td>
+    <td align="center">
+      GND
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      PLA\_S2# (I)/GPIO\_8 (I/O)(0/1.8V)
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **28**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **29**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      PERn1/USB3.1-Rx-/SSIC-RxN
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      UIM\_RESET (I)
+    </td>
+    <td align="center">
+      **30**
+    </td>
+    <td align="center">
+      **31**
+    </td>
+    <td align="center">
+      PERp1/USB3.1-Rx+/SSIC-RxP
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      UIM\_CLK (I)
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **32**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **33**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      GND
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      UIM\_DATA (I/O)
+    </td>
+    <td align="center">
+      **34**
+    </td>
+    <td align="center">
+      **35**
+    </td>
+    <td align="center">
+      PETn1/USB3.1-Tx-/SSIC-TxN
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      UIM\_PWR (I)
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **36**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **37**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      PETp1/USB3.1-Tx+/SSIC-TxP
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      DEVSLP (O)
+    </td>
+    <td align="center">
+      **38**
+    </td>
+    <td align="center">
+      **39**
+    </td>
+    <td align="center">
+      GND
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      GPIO\_0 (I/O)/SMB\_CLK (I/O)/(0/1.8V)
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **40**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **41**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      PERn0/SATA-B+
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      GPIO\_1 (I/O)/SMB\_DATA (I/O)/(0/1.8V)
+    </td>
+    <td align="center">
+      **42**
+    </td>
+    <td align="center">
+      **43**
+    </td>
+    <td align="center">
+      PERp0/SATA-B-
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      GPIO\_2 (I/O)/ALERT# (I)(0/1.8V)
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **44**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **45**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      GND
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      GPIO\_3 (I/O)(0/1.8V)
+    </td>
+    <td align="center">
+      **46**
+    </td>
+    <td align="center">
+      **47**
+    </td>
+    <td align="center">
+      PETn0/SATA-A-
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      GPIO\_4 (I/O)(0/1.8V)
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **48**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **49**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      PETp0/SATA-A+
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      PERST# (O)(0/1.8V/3.3V)
+    </td>
+    <td align="center">
+      **50**
+    </td>
+    <td align="center">
+      **51**
+    </td>
+    <td align="center">
+      GND
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      CLKREQ# (I/O)(0/1.8V/3.3V)
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **52**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **53**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      REFCLKn
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      PEWAKE# (I/O)(0/1.8V/3.3V)
+    </td>
+    <td align="center">
+      **54**
+    </td>
+    <td align="center">
+      **55**
+    </td>
+    <td align="center">
+      REFCLKp
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      NC
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **56**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **57**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      GND
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      NC
+    </td>
+    <td align="center">
+      **58**
+    </td>
+    <td align="center">
+      **59**
+    </td>
+    <td align="center">
+      ANTCTL0 (I)(0/1.8V)
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      COEX3 (I/O)(0/1.8V)
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **60**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **61**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      ANTCTL1 (I)(0/1.8V)
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      COEX\_TXD (O)(0/1.8V)
+    </td>
+    <td align="center">
+      **62**
+    </td>
+    <td align="center">
+      **63**
+    </td>
+    <td align="center">
+      ANTCTL2 (I)(0/1.8V)
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      COEX\_RXD (I)(0/1.8V)
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **64**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **65**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      ANTCTL3 (I)(0/1.8V)
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      SIM DETECT (O)
+    </td>
+    <td align="center">
+      **66**
+    </td>
+    <td align="center">
+      **67**
+    </td>
+    <td align="center">
+      RESET# (O)(0/1.8V)
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      SUSCLK (O)(0/1.8V/3.3V)
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **68**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **69**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      CONFIG\_1
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      3.3 V/VBAT
+    </td>
+    <td align="center">
+      **70**
+    </td>
+    <td align="center">
+      **71**
+    </td>
+    <td align="center">
+      GND
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      3.3 V/VBAT
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **72**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **73**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      VIO\_CFG (I) or GND
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      3.3 V/VBAT
+    </td>
+    <td align="center">
+      **74**
+    </td>
+    <td align="center">
+      **75**
+    </td>
+    <td align="center">
+      CONFIG\_2
+    </td>
+  </tr>
+</table>
+
+***
+
+## GPIO pinout
+
+![Flipper One GPIO port pinout](https://api.archbee.com/api/optimize/gyIrWpPSDySAUe-dIkHq5/e_BBoF61HusxhGt7uB7ky_gpio-port-pinout.jpg)
+
+<table isTableHeaderOn="true" columnWidths="246,69,66,279">
+  <tr>
+    <td align="center">
+      **Description**
+    </td>
+    <td align="center">
+      **PIN**
+    </td>
+    <td align="center">
+      **PIN**
+    </td>
+    <td align="center">
+      **Description**
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      3.3 V Power, up to 2A EFUSE
+    </td>
+    <td align="center">
+      **3V3**
+    </td>
+    <td align="center">
+      **GND**
+    </td>
+    <td align="center">
+      Ground
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **MCU GPIO 40**
+      PIO
+      ADC0
+      PWM8\_A
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center" colSpan="1" rowSpan="1">
+      **M40**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center" colSpan="1" rowSpan="1">
+      **M41**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **MCU GPIO 41**
+      PWM8\_B
+      ADC0
+      PIO
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      **CPU GPIO4\_B4\_D**
+      SPDIF\_RX0\_M0
+      I2C3\_SDA\_M0
+      UART2\_RX\_M1
+      CAN1\_RX\_M2
+    </td>
+    <td align="center" colSpan="1" rowSpan="1">
+      **B4**
+    </td>
+    <td align="center" colSpan="1" rowSpan="1">
+      **B5**
+    </td>
+    <td align="center">
+      **CPU GPIO4\_B5\_D**
+      CAN1\_TX\_M2
+      UART2\_TX\_M1
+      I2C3\_SCL\_M0
+      SPDIF\_TX0\_M0
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **CPU GPIO4\_B2\_D**
+      SAI1\_SDO3\_M0
+      SAI1\_SDI1\_M0
+      PDM1\_SDI1\_M1
+      SPI4\_MISO\_M2
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center" colSpan="1" rowSpan="1">
+      **B2**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center" colSpan="1" rowSpan="1">
+      **B3**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **CPU GPIO4\_B3\_D**
+      PWM2\_CH7\_M0
+      SPI3\_CSN1\_M2
+      SPI4\_CSN0\_M2
+      PDM1\_SDI0\_M1
+      SAI4\_SD0\_M0
+      SAI1\_SDI0\_M0
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      **CPU GPIO4\_B0\_D**
+      SAI1\_SDO1\_M0
+      SAI1\_SDI3\_M0
+      PDM1\_CLK1\_M1
+      SPI4\_CLK\_M2
+      UART5\_TX\_M1
+      UART6\_RTSN\_M0
+      UART2\_RTSN\_M1
+    </td>
+    <td align="center">
+      **B0**
+    </td>
+    <td align="center">
+      **B1**
+    </td>
+    <td align="center">
+      **CPU GPIO4\_B1\_D**
+      UART2\_CTSN\_M1
+      UART6\_CTSN\_M0
+      UART5\_RX\_M1
+      SPI4\_MOSI\_M2
+      PDM1\_SDI2\_M1
+      SAI1\_SDI2\_M0
+      SAI1\_SDO2\_M0
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **CPU GPIO4\_A6\_D**
+      SAI4\_LRCK\_M0
+      PDM1\_CLK0\_M1
+      SPI3\_MISO\_M2
+      I2C4\_SDA\_M1
+      UART6\_RX\_M0
+      CAN0\_RX\_M2
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **A6**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **A7**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center">
+      **CPU GPIO4\_A7\_D**
+      PWM2\_CH6\_M0
+      SPI3\_CLK\_M2
+      SAI4\_SDI1\_M0
+      SAI1\_SDO0\_M0
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      **CPU GPIO4\_A4\_D**
+      SAI4\_SCLK\_M0
+      PDM1\_SDI3\_M1
+      SPI3\_MOSI\_M2
+      I2C4\_SCL\_M1
+      UART6\_TX\_M0
+      CAN0\_TX\_M2
+    </td>
+    <td align="center">
+      **A4**
+    </td>
+    <td align="center">
+      **A5**
+    </td>
+    <td align="center">
+      **CPU GPIO4\_A5\_D**
+      I2C2\_SDA\_M2
+      UART5\_CTSN\_M1
+      SPI4\_CSN1\_M2
+      SAI1\_LRCK\_M0
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center" colSpan="1" rowSpan="1">
+      **CPU GPIO4\_A2\_D**
+      SAI1\_MCLK\_M0
+      SAI4\_MCLK\_M0
+      PWM2\_CH5\_M0
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center" colSpan="1" rowSpan="1">
+      **A2**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center" colSpan="1" rowSpan="1">
+      **A3**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center" colSpan="1" rowSpan="1">
+      **CPU GPIO4\_A3\_D**
+      PWM2\_CH4\_M1
+      I2C2\_SCL\_M2
+      UART5\_RTSN\_M1
+      SPI3\_CSN0\_M2
+      SAI1\_SCLK\_M0
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colSpan="1" rowSpan="1">
+      5V Power, up to 2A EFUSE
+    </td>
+    <td align="center" colSpan="1" rowSpan="1">
+      **5V**
+    </td>
+    <td align="center" colSpan="1" rowSpan="1">
+      **GND**
+    </td>
+    <td align="center" colSpan="1" rowSpan="1">
+      Ground
+    </td>
+  </tr>
+  <tr>
+    <td lightBackgroundColor="#f0f7ff" align="center" colSpan="1" rowSpan="1">
+      CPU USB 2.0 Data+
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center" colSpan="1" rowSpan="1">
+      **D+**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center" colSpan="1" rowSpan="1">
+      **D-**
+    </td>
+    <td lightBackgroundColor="#f0f7ff" align="center" colSpan="1" rowSpan="1">
+      CPU USB 2.0 Data-
+    </td>
+  </tr>
+</table>
+
+***
+
+## Debug port pinout
+
+![Flipper One debug port pinout](https://api.archbee.com/api/optimize/gyIrWpPSDySAUe-dIkHq5/49QBK8959z_2RwG81ffzW_debug-port-pinout.jpg)
+
+<table isTableHeaderOn="true" columnWidths="246,69,66,279">
+  <tr>
+    <td align="center">
+      **Description**
+    </td>
+    <td align="center">
+      **PIN**
+    </td>
+    <td align="center">
+      **PIN**
+    </td>
+    <td align="center">
+      **Description**
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      3V3 ⚠️ MCU POWER
+    </td>
+    <td align="center">
+      **1**
+    </td>
+    <td align="center">
+      **2**
+    </td>
+    <td align="center">
+      MCU RESET
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      MCU SWD CLOCK
+    </td>
+    <td align="center">
+      **3**
+    </td>
+    <td align="center">
+      **4**
+    </td>
+    <td align="center">
+      MCU SWD IO
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      MCU UART TX
+    </td>
+    <td align="center">
+      **5**
+    </td>
+    <td align="center">
+      **6**
+    </td>
+    <td align="center">
+      MCU UART RX
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      MCU GPIO 41
+    </td>
+    <td align="center">
+      **7**
+    </td>
+    <td align="center">
+      **8**
+    </td>
+    <td align="center">
+      MCU GPIO 40
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      CPU RESET
+    </td>
+    <td align="center">
+      **9**
+    </td>
+    <td align="center">
+      **10**
+    </td>
+    <td align="center">
+      CPU UART0 TX
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      CPU UART0 RX
+    </td>
+    <td align="center">
+      **11**
+    </td>
+    <td align="center">
+      **12**
+    </td>
+    <td align="center">
+      CPU GPIO0\_D2
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      CPU GPIO0\_D3
+    </td>
+    <td align="center">
+      **13**
+    </td>
+    <td align="center">
+      **14**
+    </td>
+    <td align="center">
+      GND
+    </td>
+  </tr>
+</table>

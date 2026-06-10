@@ -1,0 +1,61 @@
+---
+title: Operation modes
+slug: user-interface/operation-modes
+docTags: 
+createdAt: Tue Jun 09 2026 22:24:32 GMT+0000 (Coordinated Universal Time)
+---
+
+Flipper One operates in several modes depending on its hardware state and the type of software loaded. The display and LED indicate the current mode.
+
+***
+
+### Power OFF
+
+The device is completely powered down. The main CPU and MCU are fully off, and the display is not active. This mode is used for long-term storage, shipping, and maximum power saving.
+
+![Power OFF](https://api.archbee.com/api/optimize/gyIrWpPSDySAUe-dIkHq5/oyKnnS89cecV3ZeRAqTiX_ui-power-off.png "Flipper One in Power OFF Mode")
+
+***
+
+### MCU Mode
+
+Only the low-power Microcontroller Unit (MCU) is active. The device works as a power bank and displays basic info on the screen. Two GPIO pins (M40, M41) are available in this mode.
+
+![MCU Mode](https://api.archbee.com/api/optimize/gyIrWpPSDySAUe-dIkHq5/PXAzXmyxo39dUOatAIqAh_ui-mcu-mode.png "Flipper One in MCU Mode")
+
+***
+
+### Boot Menu
+
+The device is running the U-Boot menu with available Flipper OS boot profiles. The main CPU is powered on, but the operating system has not yet started.
+
+![Boot Menu](https://api.archbee.com/api/optimize/gyIrWpPSDySAUe-dIkHq5/o_JJs6vjaNME2RglZcLi9_ui-boot-menu.png "Flipper One in Boot Menu Mode")
+
+***
+
+### Linux Mode
+
+Primary mode: the full Linux system is running. All hardware components are active. Ready for networking router, applications, and desktop/TV profiles.
+
+![Linux Mode](https://api.archbee.com/api/optimize/gyIrWpPSDySAUe-dIkHq5/PapCjuGKIzFiLBcKO4Dj5_ui-linux-mode.png "Flipper One in Linux Mode")
+
+***
+
+### How to switch modes
+
+Depending on the current operating mode, the Power button :inlineImage[]{src="https://api.archbee.com/api/optimize/gyIrWpPSDySAUe-dIkHq5/fr9GWkZpzUT_YQvyPsUF7_uipowerbutton.png" alt caption} switches the mode or opens the Power menu.
+
+**Power menu** — a modal window with the available power and boot options.
+
+- To turn on the device from `Power OFF` to `MCU Mode`, long press :inlineImage[]{src="https://api.archbee.com/api/optimize/gyIrWpPSDySAUe-dIkHq5/fr9GWkZpzUT_YQvyPsUF7_uipowerbutton.png" alt caption} for 1 second.
+- Press :inlineImage[]{src="https://api.archbee.com/api/optimize/gyIrWpPSDySAUe-dIkHq5/fr9GWkZpzUT_YQvyPsUF7_uipowerbutton.png" alt caption} in `MCU Mode` or `Linux Mode` to open the Power menu.
+
+| MCU Mode                                                                                                                        | Linux Mode                                                                                                                          |
+| ------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| ![Power menu MCU Mode](https://api.archbee.com/api/optimize/gyIrWpPSDySAUe-dIkHq5/-v5KRYC7iUq1c5rfKaxC3_uipowermenumcumode.png) | ![Power menu Linux Mode](https://api.archbee.com/api/optimize/gyIrWpPSDySAUe-dIkHq5/LXXqvbK3JMVfhrFtOStSI_uipowermenulinuxmode.png) |
+
+<hint type="warning">
+  ⚠️ **Work in progress:** Button names are not final and may change.
+</hint>
+
+- Press :inlineImage[]{src="https://api.archbee.com/api/optimize/gyIrWpPSDySAUe-dIkHq5/fr9GWkZpzUT_YQvyPsUF7_uipowerbutton.png" alt caption} in `Boot Menu` to switch the device to `MCU Mode`.
